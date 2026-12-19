@@ -22,7 +22,7 @@
   [
     "art",
     "中大艺术学院",
-    "https://art.sysu.edu.cn/"
+    "https://arts.sysu.edu.cn/"
   ],
   [
     "expo",
@@ -33,5 +33,16 @@
     "city",
     "AsiaPopups",
     "https://www.asiapopups.com/guangzhou/"
-  ]
+  ],
+  ["societies", "中大团委·学生社团", "https://zdtw.sysu.edu.cn/cat/144"],
+  ["culture", "中大团委·校园文化", "https://zdtw.sysu.edu.cn/cat/108"],
+  ["ensemble", "中大高水平艺术团", "https://arts.sysu.edu.cn/student-work/group"],
+  ["practice", "中大艺术学院·艺术实践", "https://arts.sysu.edu.cn/space"],
+  ["art_youth", "中大艺术学院·团学活动", "https://arts.sysu.edu.cn/student-work/activity"],
+  ["physics", "中大物理学院·青年之窗", "https://phys.sysu.edu.cn/student-work/young"],
+  ["medicine", "中山医学院", "https://zssom.sysu.edu.cn/news"],
+  ["humanities", "中山医学院·杏林人文讲座", "https://zssom.sysu.edu.cn/event"],
+  ["science", "中大理学院·学生通知", "https://science.sysu.edu.cn/student/inform"],
+  ["departments", "中大新闻网·党政动态", "https://www.sysu.edu.cn/news/dzdt.htm"],
+  ["faculties", "中大新闻网·院系动态", "https://www.sysu.edu.cn/news/yxdt1.htm"]
 ]

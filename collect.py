@@ -13,6 +13,7 @@ from urllib.request import Request, urlopen
 from uuid import uuid5, NAMESPACE_URL
 
 from bs4 import BeautifulSoup
+import campus
 
 ROOT = Path(__file__).parent
 CST = timezone(timedelta(hours=8))
@@ -95,18 +96,20 @@ def city(html, url):
         yield item
 
 
-def academic(soup, url):
-    rows = soup.select('.articleinfo, .event-right')
+def academic(soup, url, humanities=False):
+    rows = soup.select('.events' if humanities else '.articleinfo, .event-right')
     if not rows:
         raise ValueError('missing academic list')
     for row in rows:
         a = row.select_one('h3 a[href]')
+        if humanities and (not a or '杏林人文讲座' not in a.get_text()):
+            continue
         times = [datetime.fromisoformat(t['datetime']).astimezone(CST) for t in row.select('time[datetime]')]
         place = row.select_one('.location') or next((p.select_one('span') for p in row.select('p') if '地点' in p.text), None)
         if a and times and place:
-            speaker = row.select_one('.speaker, .eventmain span')
+            speaker = row.select_one('.speaker, .eventmain span') if not humanities else None
             yield event(a.get_text(strip=True), place.get_text(strip=True), str(times[0].date()),
-                        urljoin(url, a['href']), '科研', str(times[-1].date()), times[0].strftime('%H:%M'),
+                        urljoin(url, a['href']), '校园' if humanities else '科研', str(times[-1].date()), times[0].strftime('%H:%M'),
                         times[-1].strftime('%H:%M') if len(times)>1 else '',
                         description='主讲：'+speaker.get_text(strip=True) if speaker else '')
 
@@ -175,7 +178,14 @@ def parse(source, html):
         rows = career(html, url)
     else:
         soup = BeautifulSoup(html, 'html.parser')
-        rows = academic(soup, url) if key in ('cse','gp') else announcements(soup, url, key)
+        if key in campus.BOARDS:
+            rows = campus.boards(soup, key, url, datetime.now(CST).date(), fetch, event)
+        elif key in campus.NEWS:
+            rows = campus.news(soup, url, datetime.now(CST).date(), fetch)
+        elif key in ('cse', 'gp', 'humanities'):
+            rows = academic(soup, url, key == 'humanities')
+        else:
+            rows = announcements(soup, url, key)
     return [dict(e, source=name) for e in rows if e]
 
 
@@ -216,13 +226,17 @@ def merge(previous, incoming, today):
 
 def publish(results, path):
     now = datetime.now(CST)
-    previous = json.loads(path.read_text('utf8'))['events'] if path.exists() else []
-    rows = [e for group in results if group for e in group]
+    snapshot = json.loads(path.read_text('utf8')) if path.exists() else {}
+    previous = snapshot.get('events', [])
+    incoming = [e for group in results if group for e in group]
+    rows = [e for e in incoming if 'id' in e]
     if not rows:
         raise SystemExit('No usable sources; keeping previous snapshot')
-    data = dict(version=1, updated=now.isoformat(timespec='seconds'),
+    pending = [e for e in incoming if 'published' in e] + snapshot.get('notices', [])
+    facts, notices = campus.enrich(rows + previous, pending, now.date(), fetch, event)
+    data = dict(version=1, updated=now.isoformat(timespec='seconds'), notices=notices,
                 failed=[s[1] for s,g in zip(SOURCES,results) if g is None],
-                events=merge(previous,rows,now.date()))
+                events=merge(previous,rows + facts,now.date()))
     path.parent.mkdir(exist_ok=True, parents=True)
     path.with_suffix('.tmp').write_text(json.dumps(data, ensure_ascii=False, indent=2), 'utf8')
     path.with_suffix('.tmp').replace(path)
