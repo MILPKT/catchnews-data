@@ -1,6 +1,26 @@
 {
   "version": 1,
-  "updated": "2026-12-19T15:03:05+08:00",
+  "updated": "2026-12-19T17:18:37+08:00",
+  "notices": [
+    {
+      "title": "年底有点累？来听新年音乐会放松一下",
+      "link": "https://mp.weixin.qq.com/s/ESMUe2gmHF6vnBbSqP_Nqg",
+      "published": "2026-12-18",
+      "source": "中大新闻网·党政动态"
+    },
+    {
+      "title": "共赴冬日之约 | 2026年多语种文化节暨草地音乐会来啦",
+      "link": "https://mp.weixin.qq.com/s/MSr6q3mHw8gzHOLCRmS7tg",
+      "published": "2026-12-18",
+      "source": "中大新闻网·党政动态"
+    },
+    {
+      "title": "就在周日！多语种文化节暨草地音乐等你来",
+      "link": "https://mp.weixin.qq.com/s/UxtSECQgxxvWaVad2wU8sg",
+      "published": "2026-12-17",
+      "source": "中大新闻网·党政动态"
+    }
+  ],
   "failed": [
     "广州本地宝"
   ],
@@ -759,6 +779,22 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "5803eff8e156500b83493cf3adecdabc",
+      "title": "“史鉴物华·千境逐梦”史物联办主题嘉年华",
+      "place": "中山大学广州校区南校园亲新广场",
+      "start": "2026-11-28",
+      "end": "2026-11-28",
+      "time": "14:30",
+      "until": "20:00",
+      "area": "南校园",
+      "category": "校园",
+      "status": "",
+      "links": [
+        "https://phys.sysu.edu.cn/article/1868"
+      ],
+      "source": "中大物理学院·青年之窗"
+    },
+    {
       "id": "34fc377a832d56efbbcc2a315b6219da",
       "title": "「三十而立 继往开来」广州雕塑公园30周年暨吴信坤艺术作品展",
       "place": "广州雕塑公园 雕塑馆（白云区下塘西路545号）",
@@ -795,6 +831,23 @@
       "description": "周二至周日 09:00–17:30（17:00停止入场），周一闭馆（法定节假日除外）",
       "cost": "",
       "source": "AsiaPopups"
+    },
+    {
+      "id": "c8adaae64732545da9c66c792e0cd4c7",
+      "title": "“杏林人文讲座”第32期预告 | 音乐疗愈：格莱美音乐奖A Far Cry特邀演奏家来了！",
+      "place": "广州校区北校园新教学楼305",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "time": "19:00",
+      "until": "20:30",
+      "area": "北校园",
+      "category": "校园",
+      "status": "",
+      "links": [
+        "https://zssom.sysu.edu.cn/event/12419"
+      ],
+      "description": "",
+      "source": "中山医学院·杏林人文讲座"
     },
     {
       "id": "7947c49ed25c563fa19a99088b2cd832",
@@ -1606,6 +1659,40 @@
         "https://career.sysu.edu.cn/teachin/view/id/175359"
       ],
       "source": "中大就业指导中心"
+    },
+    {
+      "id": "82cc27bb8efc59dea61e6338a6569468",
+      "title": "六弦和鸣——古典吉他师生音乐会",
+      "place": "中山大学南校园熊德龙学生活动中心二楼音乐厅",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "time": "19:30",
+      "until": "",
+      "area": "南校园",
+      "category": "演出",
+      "status": "",
+      "links": [
+        "https://mp.weixin.qq.com/s/35XCwSf0I4vL2A-Y9bD8hg"
+      ],
+      "source": "中大艺术团在线",
+      "description": "据主办方发布的活动海报人工核对。"
+    },
+    {
+      "id": "1192c43723d55d258b3b0a9a9f84e026",
+      "title": "中山医学院2027年新年晚会",
+      "place": "中山大学广州北校园校友会堂",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "time": "",
+      "until": "",
+      "area": "北校园",
+      "category": "演出",
+      "status": "拟举办",
+      "links": [
+        "https://zssom.sysu.edu.cn/article/12418"
+      ],
+      "description": "主办方公布的是拟定安排，场次与入场要求请以最新通知为准。",
+      "source": "中山医学院"
     },
     {
       "id": "37dc59babddc5c59913e3524a1a914fd",
