@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T13:44:23+08:00",
+  "updated": "2026-12-19T13:47:37+08:00",
   "failed": [
     "广州本地宝"
   ],
@@ -1582,7 +1582,7 @@
       "until": "",
       "area": "天河",
       "category": "商场",
-      "status": "时间已调整",
+      "status": "",
       "links": [
         "https://www.guangzhou-marathon.com/",
         "https://www.asiapopups.com/guangzhou/events/gz-marathon-2026/"

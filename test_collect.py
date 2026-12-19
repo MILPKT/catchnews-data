@@ -21,6 +21,10 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(out),1)
         self.assertEqual(merge(out, [dict(changed,status='已取消')],self.day)[0]['status'],'已取消')
 
+    def test_adding_missing_time_is_not_a_reschedule(self):
+        out = merge([self.a],[dict(self.a,time='10:30')],self.day)
+        self.assertEqual(out[0]['status'],'')
+
     def test_academic(self):
         html = '<div class="articleinfo"><h3><a href="/event/2">AI</a></h3><p class="location">东校园</p><time datetime="2026-12-31T17:30:00Z"></time></div>'
         item = parse(SOURCES[0],html)[0]

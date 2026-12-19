@@ -193,7 +193,8 @@ def merge(previous, incoming, today):
     index = {e['id']:e for e in previous}
     for row in incoming:
         old = index.get(row['id'])
-        if old and (old['start'],old['time'],old['end']) != (row['start'],row['time'],row['end']):
+        if old and ((old['start'], old['end']) != (row['start'], row['end']) or
+                    (old['time'] and row['time'] and old['time'] != row['time'])):
             row['status'] = row['status'] or '时间已调整'
         elif old and old.get('status') == '时间已调整' and not row['status']:
             row['status'] = old['status']
