@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-19T13:36:13+08:00",
+  "updated": "2026-12-19T13:44:23+08:00",
   "failed": [
-    "中大计算机学院",
     "广州本地宝"
   ],
   "events": [
@@ -222,7 +221,7 @@
       "end": "2027-02-28",
       "time": "",
       "until": "",
-      "area": "广州其他",
+      "area": "荔湾",
       "category": "商场",
       "status": "",
       "links": [
@@ -636,7 +635,7 @@
       "end": "2026-12-22",
       "time": "",
       "until": "",
-      "area": "广州其他",
+      "area": "越秀",
       "category": "二次元",
       "status": "",
       "links": [
@@ -1524,7 +1523,7 @@
       "end": "2026-12-26",
       "time": "",
       "until": "",
-      "area": "广州其他",
+      "area": "天河",
       "category": "二次元",
       "status": "",
       "links": [
@@ -1555,25 +1554,6 @@
       "source": "AsiaPopups"
     },
     {
-      "id": "2ce88035a5c6558fbcc406c30967626e",
-      "title": "2026广汽丰田广州马拉松赛",
-      "place": "起点 天河体育中心南广场 → 终点 海心沙星光大道（赛道跨天河、海珠、荔湾、越秀）",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "time": "",
-      "until": "",
-      "area": "广州其他",
-      "category": "商场",
-      "status": "",
-      "links": [
-        "https://www.guangzhou-marathon.com/",
-        "https://www.asiapopups.com/guangzhou/events/gz-marathon-2026/"
-      ],
-      "description": "07:00 / 07:10 / 07:20 / 07:30 分四枪起跑（5:00起检录）",
-      "cost": "",
-      "source": "AsiaPopups"
-    },
-    {
       "id": "6decc75d9e605075bda70bac3a817490",
       "title": "海邦剩馥——广东侨批文化艺术展（广州艺术博物院）",
       "place": "广州艺术博物院（广州美术馆）15号厅（海珠区艺苑路198号）",
@@ -1589,6 +1569,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-qiaopi-culture-2026/"
       ],
       "description": "周二至周日 09:00–17:30（17:00停止入场），周一闭馆（法定节假日除外）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "2ce88035a5c6558fbcc406c30967626e",
+      "title": "2026广汽丰田广州马拉松赛",
+      "place": "起点 天河体育中心南广场 → 终点 海心沙星光大道（赛道跨天河、海珠、荔湾、越秀）",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "07:00",
+      "until": "",
+      "area": "天河",
+      "category": "商场",
+      "status": "时间已调整",
+      "links": [
+        "https://www.guangzhou-marathon.com/",
+        "https://www.asiapopups.com/guangzhou/events/gz-marathon-2026/"
+      ],
+      "description": "07:00 / 07:10 / 07:20 / 07:30 分四枪起跑（5:00起检录）",
       "cost": "",
       "source": "AsiaPopups"
     },

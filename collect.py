@@ -1,5 +1,7 @@
 """Produce a public index of Guangzhou event facts. No user data."""
 import base64
+import gzip
+import io
 import json
 import re
 import zlib
@@ -19,10 +21,10 @@ AREAS = {
     '南校园': '南校园|南校区|熊德龙|梁銶琚|South Campus',
     '东校园': '东校园|东校区|East Campus|地理学院大楼|计算机学院',
     '北校园': '北校园|北校区|North Campus',
-    '天河': '天河区|正佳|太古汇|天环广场|天河南|天河路|体育西路|天环购物|天河城广场',
-    '越秀': '越秀区|北京路|东山口|越秀公园',
+    '天河': '天河区|天河体育中心|时尚天河|正佳|太古汇|天环广场|天河南|天河路|体育西路|天环购物|天河城广场',
+    '越秀': '越秀区|动漫星城|北京路|东山口|越秀公园',
     '海珠': '海珠区|琶洲|乐峰广场|广州塔',
-    '荔湾': '荔湾区|白鹅潭|永庆坊|聚龙湾',
+    '荔湾': '荔湾区|白鵝潭|白鹅潭|永庆坊|聚龙湾',
     '番禺': '番禺区|汉溪|番禺|广州南站|大学城',
     '白云': '白云区|白云山', '黄埔': '黄埔区', '南沙': '南沙区',
     '花都': '花都区', '增城': '增城区', '从化': '从化区'
@@ -33,6 +35,9 @@ def fetch(url):
     req = Request(url, headers={'User-Agent': 'CatchNews/1.0 (+https://github.com/MILPKT/catchnews-data)'})
     with urlopen(req, timeout=20) as r:
         data = r.read(5_000_000)
+        if data.startswith(b'\x1f\x8b'):
+            with gzip.GzipFile(fileobj=io.BytesIO(data)) as compressed:
+                data = compressed.read(5_000_000)
     try:
         return data.decode('utf-8')
     except UnicodeDecodeError:
@@ -76,6 +81,10 @@ def city(html, url):
         clock, until = (t.zfill(5) for t in times.groups()) if times else ('', '')
         if until > '23:59' or until < clock:
             clock = until = ''
+        if not clock and row['start'] == row['end']:
+            first = re.match(r'^(\d{1,2}:\d\d)\s*/', hours)
+            if first:
+                clock = first[1].zfill(5)
         note = row.get('note') or ''
         cost = re.search(r'(?:免费(?:入场|入园|参观)|免门票|(?:票价|门票)[：: ]*\d+(?:元|港币))', note)
         link = urljoin(url, 'events/' + row['id'].replace('_', '-') + '/')
