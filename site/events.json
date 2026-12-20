@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-19T17:18:37+08:00",
+  "updated": "2026-12-20T13:35:50+08:00",
   "notices": [
+    {
+      "title": "抢票开启！2027年中山医学院新年晚会即将登场！",
+      "link": "https://mp.weixin.qq.com/s/z5z2r070J-rdwXrBGyyV_A",
+      "published": "2026-12-19",
+      "source": "中大新闻网·院系动态"
+    },
     {
       "title": "年底有点累？来听新年音乐会放松一下",
       "link": "https://mp.weixin.qq.com/s/ESMUe2gmHF6vnBbSqP_Nqg",
@@ -378,7 +384,7 @@
       "category": "展览",
       "status": "",
       "links": [
-        "https://arthing.org/archives/2026/11/0072771.html",
+        "https://mp.weixin.qq.com/s/ZlV4o1Uj-XrMkU6RCp2KMQ",
         "https://www.asiapopups.com/guangzhou/events/gz-luca-harlacher-whimsical-2026/"
       ],
       "description": "周二至周日 10:00–18:00（17:00 停止入场），周一闭馆",
@@ -569,6 +575,25 @@
       ],
       "description": "商场 10:00-22:00（装置全天可看）",
       "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "4d50619e69195875945cb86b2034f0ee",
+      "title": "水豚噜噜广州首展「寻找噜噜圣诞松弛足迹」（北京路天河城）",
+      "place": "广州北京路天河城 A区南广场・B区4–5楼空中花园（越秀区北京路168号）",
+      "start": "2026-11-21",
+      "end": "2027-01-10",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://sina.cn/news/detail/5364745859237687.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-capylulu-teemall-2026/"
+      ],
+      "description": "商场营业时间（约 10:00–22:00）",
+      "cost": "免费参观",
       "source": "AsiaPopups"
     },
     {
@@ -829,6 +854,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-yingbi-liuhui-2026/"
       ],
       "description": "周二至周日 09:00–17:30（17:00停止入场），周一闭馆（法定节假日除外）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "af3b5497c30b5cb2a5b542f31e922d39",
+      "title": "广州太古汇「姜饼人森林」圣诞市集",
+      "place": "广州太古汇 L3平台（广州市天河区天河路383号）",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "",
+      "until": "",
+      "area": "天河",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.28talk.com.hk/events/M000001_BIGTALK20261021_065?lang=zh-CN",
+        "https://www.asiapopups.com/guangzhou/events/gz-gingerbread-forest-taikoo-2026/"
+      ],
+      "description": "详见商场公告",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -1115,7 +1159,7 @@
       "category": "展览",
       "status": "",
       "links": [
-        "https://www.arthing.org/archives/2026/12/0074777.html",
+        "https://mp.weixin.qq.com/s/5yICazdxzgyxJTvx2Ie_xA",
         "https://www.asiapopups.com/guangzhou/events/gz-chenlulu-ramble-2026/"
       ],
       "description": "周一至周五 10:00-19:00（需预约）",
@@ -1263,10 +1307,29 @@
       "category": "展览",
       "status": "",
       "links": [
-        "https://www.arthing.org/archives/2026/12/0074693.html",
+        "https://vitamincreativespace.com/en/?project=catharina-van-eetvelde-theirs-is-kindness",
         "https://www.asiapopups.com/guangzhou/events/gz-eetvelde-kindness-2026/"
       ],
       "description": "周三至周日 13:00-17:00（周一、周二闭馆，需预约）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "0a60efc8edf6507fbc40acab11364eb8",
+      "title": "《永劫无间》×陶陶居「日上三竿，饮茶先」广州联动",
+      "place": "陶陶居正佳广场店（天河路228号正佳广场6楼；另设太古汇、天河城、番禺天河城、万国广场等分店）",
+      "start": "2026-12-14",
+      "end": "2026-12-30",
+      "time": "",
+      "until": "",
+      "area": "天河",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.taptap.cn/moment/880186722149731684",
+        "https://www.asiapopups.com/guangzhou/events/gz-yongjie-taotaoju-2026/"
+      ],
+      "description": "各门店营业时间不同，以门店公布为准",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -1285,6 +1348,25 @@
         "https://career.sysu.edu.cn/teachin/view/id/175357"
       ],
       "source": "中大就业指导中心"
+    },
+    {
+      "id": "684fdeb19f395c8fac8ff91bcb27d863",
+      "title": "光影对话——新中国海报设计作品巡展（广东美术馆新馆）",
+      "place": "广东美术馆新馆（白鹅潭）5楼21号厅（荔湾区白鹅潭南路19号）",
+      "start": "2026-12-15",
+      "end": "2027-02-28",
+      "time": "",
+      "until": "",
+      "area": "荔湾",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261215_18546.shtml",
+        "https://www.asiapopups.com/guangzhou/events/gz-gdmoa-poster-design-2026/"
+      ],
+      "description": "周二至周日 9:00–17:00（16:30 停止入场，16:45 开始清场）；周一闭馆（法定节假日和特殊情况除外）",
+      "cost": "",
+      "source": "AsiaPopups"
     },
     {
       "id": "1fca155a75aa50a1a2ffc8514305e3a9",
@@ -1693,6 +1775,25 @@
       ],
       "description": "主办方公布的是拟定安排，场次与入场要求请以最新通知为准。",
       "source": "中山医学院"
+    },
+    {
+      "id": "495ef5ea4ba35ab8987f8ffbb2280cb6",
+      "title": "JohnsonMeow 广州快闪店（君超中心）",
+      "place": "广州天河区黄埔大道中652号 君超中心 L1层 A中庭",
+      "start": "2026-12-24",
+      "end": "2026-12-31",
+      "time": "10:00",
+      "until": "21:30",
+      "area": "天河",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.sina.cn/news/detail/5377219099625366.html",
+        "https://www.asiapopups.com/guangzhou/events/johnsonmeow-jungchao-gz-2026/"
+      ],
+      "description": "10:00–21:30",
+      "cost": "",
+      "source": "AsiaPopups"
     },
     {
       "id": "37dc59babddc5c59913e3524a1a914fd",
