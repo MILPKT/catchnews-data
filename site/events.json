@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-20T13:35:50+08:00",
+  "updated": "2026-12-21T14:13:35+08:00",
   "notices": [
-    {
-      "title": "抢票开启！2027年中山医学院新年晚会即将登场！",
-      "link": "https://mp.weixin.qq.com/s/z5z2r070J-rdwXrBGyyV_A",
-      "published": "2026-12-19",
-      "source": "中大新闻网·院系动态"
-    },
     {
       "title": "年底有点累？来听新年音乐会放松一下",
       "link": "https://mp.weixin.qq.com/s/ESMUe2gmHF6vnBbSqP_Nqg",
@@ -447,40 +441,6 @@
       "description": "周三至周日 10:00-17:00（16:30停止入场），周一、周二闭馆",
       "cost": "",
       "source": "AsiaPopups"
-    },
-    {
-      "id": "5fc90f3131c55b6eba58216a79823890",
-      "title": "讲座预告 | 面向城市治理的空间数据挖掘与大语言模型:解码邻里问题与社区演变",
-      "place": "中山大学广州校区东校园地理科学与规划学院B210会议室",
-      "start": "2026-11-19",
-      "end": "2026-11-19",
-      "time": "14:30",
-      "until": "16:00",
-      "area": "东校园",
-      "category": "科研",
-      "status": "",
-      "links": [
-        "https://gp.sysu.edu.cn/event/4844"
-      ],
-      "description": "主讲：刘艳（香港中文大学地理与资源管理学系教授）",
-      "source": "中大地理科学与规划学院"
-    },
-    {
-      "id": "8b81a4a364795b84a1ac2d8b5faa6417",
-      "title": "讲座预告 | 中山大学—海德堡大学联合系列讲座 “城市、社会与数字地理：中国与欧洲的案例” （第4讲）",
-      "place": "地理学院大楼A506(线上线下结合)",
-      "start": "2026-11-19",
-      "end": "2026-11-19",
-      "time": "17:15",
-      "until": "18:45",
-      "area": "东校园",
-      "category": "科研",
-      "status": "",
-      "links": [
-        "https://gp.sysu.edu.cn/event/4846"
-      ],
-      "description": "主讲：郭杰（副教授 中山大学地理科学与规划学院）、Vesna Coutureau（研究助理 海德堡大学地理系）、Julia Poerting（博士后 海德堡大学地理系）",
-      "source": "中大地理科学与规划学院"
     },
     {
       "id": "38aae606873152f2bf76cd0a39d26bbb",
@@ -1388,6 +1348,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "5c065c620b6e5a31927bcf19c178a772",
+      "title": "闻风相悦艺术馆开馆首展「素雅逸韵——中国艺术大家·苏百钧工笔画精品展」（广州）",
+      "place": "闻风相悦艺术馆（越秀区环市东路天胜村18号，闻风相悦东方文化美学生活空间）",
+      "start": "2026-12-16",
+      "end": "2027-02-28",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://huacheng.gz-cmc.com/pages/2026/12/16/c9d9b79d69d64ae6a33f1ff60e47aa2c.html",
+        "https://www.asiapopups.com/guangzhou/events/wfyx-su-baijun-gz-2026/"
+      ],
+      "description": "周二至周日 10:00–18:00（周一闭馆，节假日除外）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "63d34e5fc22b5463a7ab20f867caae8c",
       "title": "2026广州国际美食节",
       "place": "番禺区长隆万博商务区·万博中心（主会场）",
@@ -1632,6 +1611,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "ebecd43132a05dc59bdb4b360fa150de",
+      "title": "边狱巴士 LIMBUS COMPANY 秋日 FAIR in animate 广州店",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区中山五路）",
+      "start": "2026-12-18",
+      "end": "2027-01-17",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://m.weibo.cn/detail/5374969388728670",
+        "https://www.asiapopups.com/guangzhou/events/limbus-animate-gz-2026/"
+      ],
+      "description": "商场 10:00–22:00",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "6de91a10719b5819afabeec8ecf180ea",
       "title": "不藏私面包生活节 广州站（PO PARK 东方宝泰）",
       "place": "PO PARK 东方宝泰 首层东门广场・瀑布广场・户外广场（天河区 广州东站上盖）",
@@ -1775,6 +1773,41 @@
       ],
       "description": "主办方公布的是拟定安排，场次与入场要求请以最新通知为准。",
       "source": "中山医学院"
+    },
+    {
+      "id": "2824907d997b52f9ae0dfd00796d6f50",
+      "title": "抢票开启！2027年中山医学院新年晚会即将登场！",
+      "place": "北校园校友会堂",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "time": "19:00",
+      "until": "20:30",
+      "area": "北校园",
+      "category": "演出",
+      "status": "",
+      "links": [
+        "https://zssom.sysu.edu.cn/article/12454"
+      ],
+      "source": "中山医学院"
+    },
+    {
+      "id": "53dbbcb341d25b68b8fda938bd93d61a",
+      "title": "凯德广场·云尚「自来熟·双旦集」圣诞市集（广州）",
+      "place": "凯德广场·云尚 L1 外广场（白云区云城西路890号）",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "time": "",
+      "until": "",
+      "area": "白云",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.xkb.com.cn/articleDetail/544894",
+        "https://www.asiapopups.com/guangzhou/events/gz-yunshang-zilairou-market-2026/"
+      ],
+      "description": "商场 10:00–22:00（市集时段以现场公告为准）",
+      "cost": "",
+      "source": "AsiaPopups"
     },
     {
       "id": "495ef5ea4ba35ab8987f8ffbb2280cb6",
