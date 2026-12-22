@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T14:13:35+08:00",
+  "updated": "2026-12-22T14:59:48+08:00",
   "notices": [
     {
       "title": "年底有点累？来听新年音乐会放松一下",
@@ -264,7 +264,7 @@
       "category": "展览",
       "status": "",
       "links": [
-        "https://i.ifeng.com/c/8xBN14mXG8u",
+        "https://huodong.com/event/detail/dnmplv",
         "https://www.asiapopups.com/guangzhou/events/gz-wave-1914-art-season-2026/"
       ],
       "description": "10:00–20:00（户外雕塑展免费；XR 体验另行购票）",
@@ -306,6 +306,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-miniese-ar-exhibition-2026/"
       ],
       "description": "每日 13:00–22:00（21:30 停止入场）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "e400faeac3885cf29111b1ff154926bc",
+      "title": "宋洋 × 吴冠中官方艺术联名展｜Bad Girl 20 周年宋洋广州个展",
+      "place": "广州宋洋美术馆（云汇馆）6楼（黄埔区科学大道 GetMall 云汇天地）",
+      "start": "2026-10-27",
+      "end": "2026-12-31",
+      "time": "",
+      "until": "",
+      "area": "黄埔",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://huodong.com/event/detail/cbpeqs",
+        "https://www.asiapopups.com/guangzhou/events/songyang-wuguanzhong-gz-2026/"
+      ],
+      "description": "",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -439,6 +458,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-caiju-2026/"
       ],
       "description": "周三至周日 10:00-17:00（16:30停止入场），周一、周二闭馆",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "35426665a1075dd09799758bf4565ca8",
+      "title": "BanG Dream! ハロー、ハッピーワールド！ × Flower Garden in animate 广州店",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区吉祥路1号）",
+      "start": "2026-11-20",
+      "end": "2026-12-31",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://www.sina.cn/news/detail/5367268570828529.html",
+        "https://www.asiapopups.com/guangzhou/events/bangdream-hhw-animate-gz-2026/"
+      ],
+      "description": "商场营业时间内（10:00–21:30，周末至 22:00）",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -961,6 +999,44 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "b179692a8c935a76aaabfc6f56563051",
+      "title": "妖精的尾巴 20 周年纪念 FAIR in animate 广州店",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区吉祥路1号）",
+      "start": "2026-12-04",
+      "end": "2026-12-28",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://weibo.com/2050769850/RtTF6yBTV",
+        "https://www.asiapopups.com/guangzhou/events/fairytail-animate-gz-2026/"
+      ],
+      "description": "商场营业时间内（10:00–21:30，周末至 22:00）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "c8d073809de7569db1cba51038dfc4ee",
+      "title": "《光逝去的夏天》animate FAIR 广州店",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区吉祥路1号）",
+      "start": "2026-12-04",
+      "end": "2027-01-03",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://weibo.com/2050769850/RtaT4ugGU",
+        "https://www.asiapopups.com/guangzhou/events/gz-hikaru-animate-2026/"
+      ],
+      "description": "商场营业时间内（10:00–21:30，周末至 22:00）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "31064a3dcca5532eb0841307b2761a59",
       "title": "《偶像梦幻祭2》六周年「繁星永续」主题快闪 广州站",
       "place": "时尚天河 4号入口中庭（天河区天河路299号）",
@@ -1214,6 +1290,25 @@
         "https://www.asiapopups.com/guangzhou/events/sky-light-popup-zhengjia-2026/"
       ],
       "description": "以商場營業時間為準",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "064ab290adb15e03913903adcec20474",
+      "title": "咒术回战 第3季回顾 FAIR Part 1 in animate 广州店",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区吉祥路1号）",
+      "start": "2026-12-12",
+      "end": "2027-01-03",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://m.weibo.cn/detail/5374214384124192",
+        "https://www.asiapopups.com/guangzhou/events/jjk-animate-gz-2026/"
+      ],
+      "description": "商场营业时间内（10:00–21:30，周末至 22:00）",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -1649,6 +1744,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "40ab622954e3502e9b42e60813ea9672",
+      "title": "学园偶像大师 ECLIPSE LIGHT FAIR in animate 广州店",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区吉祥路1号）",
+      "start": "2026-12-19",
+      "end": "2027-01-17",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://m.weibo.cn/detail/5372719471788348",
+        "https://www.asiapopups.com/guangzhou/events/gakumas-animate-gz-2026/"
+      ],
+      "description": "商场营业时间内（10:00–21:30，周末至 22:00）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "79bb3675d8655db1af99e0ec782e5982",
       "title": "SUNRISEPOP × hololive 广州站快闪",
       "place": "时尚天河 B1 中区中一街（中庭中一区）",
@@ -1825,6 +1939,25 @@
         "https://www.asiapopups.com/guangzhou/events/johnsonmeow-jungchao-gz-2026/"
       ],
       "description": "10:00–21:30",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "f2c1a96cb22d5bad92ad9e709ab144ae",
+      "title": "BanG Dream! MyGO!!!!! // Ave Mujica × animate cafe 广州店",
+      "place": "animate cafe 广州店（动漫星城东区负二层 E2017-2018铺，越秀区吉祥路1号）",
+      "start": "2026-12-25",
+      "end": "2027-01-26",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://www.sina.cn/news/detail/5373822216701186.html",
+        "https://www.asiapopups.com/guangzhou/events/bangdream-animate-cafe-gz-2026/"
+      ],
+      "description": "按 bilibili 会员购 预约场次入场（动漫星城 10:00–21:30，周末至 22:00）",
       "cost": "",
       "source": "AsiaPopups"
     },
