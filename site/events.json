@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-22T14:59:48+08:00",
+  "updated": "2026-12-23T14:29:17+08:00",
   "notices": [
+    {
+      "title": "第八届中山大学航空航天科技文化节，开幕！",
+      "link": "https://mp.weixin.qq.com/s/P1Ii8ydnU8s-IZ7syZomog",
+      "published": "2026-12-22",
+      "source": "中大新闻网·院系动态"
+    },
     {
       "title": "年底有点累？来听新年音乐会放松一下",
       "link": "https://mp.weixin.qq.com/s/ESMUe2gmHF6vnBbSqP_Nqg",
@@ -1962,6 +1968,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "08e83f63cbce5477b47bd62e4971f86c",
+      "title": "广州·鸣潮「向光」同人Only",
+      "place": "池沼 CHIZHAO LIVEHOUSE 科学城店（黄埔区科学大道195号 A5栋 L1层509铺）",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "",
+      "until": "",
+      "area": "黄埔",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://show.bilibili.com/platform/detail.html?id=1007957",
+        "https://www.asiapopups.com/guangzhou/events/gz-wuwa-xiangguang-only-2026/"
+      ],
+      "description": "",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "37dc59babddc5c59913e3524a1a914fd",
       "title": "第七届奇妙星空市集暨新年新世界慈善音乐会（汉溪K11）",
       "place": "汉溪K11购物艺术中心 三楼鲸鱼花园（番禺区汉溪大道东178号）",
@@ -1996,6 +2021,62 @@
         "https://www.asiapopups.com/guangzhou/events/angela-zhang-player-gz-2026/"
       ],
       "description": "19:00开演（12/26、12/27 两场）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "43684c1644595a6ea039713b6fa7282f",
+      "title": "广州·VOCALOID术力口同人only-6.0",
+      "place": "健康港星河COCO Park（荔湾区翠园路）",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "",
+      "until": "",
+      "area": "荔湾",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://show.bilibili.com/platform/detail.html?id=1007308",
+        "https://www.asiapopups.com/guangzhou/events/gz-vocaloid-only-2026/"
+      ],
+      "description": "",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "20b8a4cd48ac54c1ae37df05bf865185",
+      "title": "2026-2027 湖南卫视芒果TV跨年演唱会（广州南沙）",
+      "place": "大湾区文化体育中心 体育场（南沙区万顷沙镇滨湾路）",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time": "",
+      "until": "",
+      "area": "南沙",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.asiapopups.com/guangzhou/events/gz-hunan-newyear-concert-2027/"
+      ],
+      "description": "12月31日 19:30 开演",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "b770cfa7773e5a33804d49ed0660eb55",
+      "title": "「我们同样勇敢」·2027启新主题晚会（广州中山纪念堂）",
+      "place": "广州中山纪念堂（越秀区东风中路259号）",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://news.southcn.com/node_54a44f01a2/a946c3c74a.shtml",
+        "https://www.asiapopups.com/guangzhou/events/gz-qixin-gala-2027/"
+      ],
+      "description": "",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -2184,6 +2265,25 @@
       ],
       "description": "2月3日–4日 8:00–24:00；2月5日 8:00–次日2:00（花市期间封路）",
       "cost": "免费入场",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "dd7679ccc50359f3af0c2915fa7ef4b4",
+      "title": "2027 白云迎春花市（云城东路白云万达广场）",
+      "place": "广州市白云区云城东路 白云万达广场",
+      "start": "2027-02-03",
+      "end": "2027-02-05",
+      "time": "",
+      "until": "",
+      "area": "白云",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://huacheng.gz-cmc.com/pages/2026/12/18/71a8205a53f546e69e2e43e7a93edb72.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-baiyun-flower-market-2027/"
+      ],
+      "description": "2月3日〜5日（农历腊月廿七至除夕，共3天；每日开放时间待花市办公布）",
+      "cost": "",
       "source": "AsiaPopups"
     },
     {
