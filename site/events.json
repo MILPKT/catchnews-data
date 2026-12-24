@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-23T14:29:17+08:00",
+  "updated": "2026-12-24T14:39:55+08:00",
   "notices": [
+    {
+      "title": "药苑情深，盼您回家｜药学院2026年校友嘉年华暨校友理事大会邀您共叙情谊",
+      "link": "https://mp.weixin.qq.com/s/psiWKQV0HiVj9yQwER4e7A",
+      "published": "2026-12-23",
+      "source": "中大新闻网·院系动态"
+    },
     {
       "title": "第八届中山大学航空航天科技文化节，开幕！",
       "link": "https://mp.weixin.qq.com/s/P1Ii8ydnU8s-IZ7syZomog",
@@ -28,7 +34,8 @@
     }
   ],
   "failed": [
-    "广州本地宝"
+    "广州本地宝",
+    "中大新闻网·党政动态"
   ],
   "events": [
     {
@@ -1878,6 +1885,25 @@
       "description": "据主办方发布的活动海报人工核对。"
     },
     {
+      "id": "0f12e5b9935654fda92f89e4659a41f1",
+      "title": "洪耀：時空一根線（廣州美術學院美術館 昌崗校區）",
+      "place": "廣州美術學院美術館（昌崗校區）1-3號廳（海珠區昌崗東路257號）",
+      "start": "2026-12-22",
+      "end": "2027-02-25",
+      "time": "",
+      "until": "",
+      "area": "广州其他",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://artmuseum.gzarts.edu.cn/zx1/qbnr1/cgg.htm",
+        "https://www.asiapopups.com/guangzhou/events/gz-hongyao-gzarts-2026/"
+      ],
+      "description": "週二至週日 09:00–17:00（16:30 停止入場）；週一閉館",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "1192c43723d55d258b3b0a9a9f84e026",
       "title": "中山医学院2027年新年晚会",
       "place": "中山大学广州北校园校友会堂",
@@ -1893,6 +1919,25 @@
       ],
       "description": "主办方公布的是拟定安排，场次与入场要求请以最新通知为准。",
       "source": "中山医学院"
+    },
+    {
+      "id": "c1b547b0a2025f2292622b50466444ec",
+      "title": "沈采個展——第三音的演奏者（廣東美術館本館 7號空間·第三十五回）",
+      "place": "廣東美術館本館 二樓7號廳（越秀區二沙島煙雨路38號）",
+      "start": "2026-12-22",
+      "end": "2027-02-21",
+      "time": "",
+      "until": "",
+      "area": "广州其他",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261221_18555.shtml",
+        "https://www.asiapopups.com/guangzhou/events/gz-shencai-gdmoa-2026/"
+      ],
+      "description": "週二至週日 09:00–17:00（16:30 停止入場）；週一閉館",
+      "cost": "",
+      "source": "AsiaPopups"
     },
     {
       "id": "2824907d997b52f9ae0dfd00796d6f50",
@@ -1926,6 +1971,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-yunshang-zilairou-market-2026/"
       ],
       "description": "商场 10:00–22:00（市集时段以现场公告为准）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "dc5ec1456a67510e9580ac968ba44086",
+      "title": "《孤独摇滚》原画主题快闪（广州站）",
+      "place": "时尚天河 西区ZL004（名创优品对面・天河区时尚天河商业广场）",
+      "start": "2026-12-24",
+      "end": "2027-01-24",
+      "time": "",
+      "until": "",
+      "area": "天河",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://xhslink.com/o/2Aqtfmu1izw",
+        "https://www.asiapopups.com/guangzhou/events/gz-bocchi-rock-popup-2026/"
+      ],
+      "description": "",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -2025,6 +2089,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "d76aaeadf67556b19d3162ef5e21ed5c",
+      "title": "《地狱有什么不好？》× animate cafe STAND 广州店 主题饮品",
+      "place": "动漫星城 东区负二层 E2017–E2018 animate cafe STAND广州店（越秀区吉祥路1号）",
+      "start": "2026-12-26",
+      "end": "2027-01-26",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://weibo.com/6596632265/RvqIMnDEF",
+        "https://www.asiapopups.com/guangzhou/events/gz-helluva-animate-cafe-2026/"
+      ],
+      "description": "",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "43684c1644595a6ea039713b6fa7282f",
       "title": "广州·VOCALOID术力口同人only-6.0",
       "place": "健康港星河COCO Park（荔湾区翠园路）",
@@ -2042,6 +2125,22 @@
       "description": "",
       "cost": "",
       "source": "AsiaPopups"
+    },
+    {
+      "id": "8fda4e4badae5c3d9ef43d852351cfd2",
+      "title": "深圳市罗湖区教育局2027届校园招聘宣讲会",
+      "place": "熊德龙学生活动中心何镜波讲学厅",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "time": "19:00",
+      "until": "",
+      "area": "南校园",
+      "category": "就业",
+      "status": "",
+      "links": [
+        "https://career.sysu.edu.cn/teachin/view/id/175368"
+      ],
+      "source": "中大就业指导中心"
     },
     {
       "id": "20b8a4cd48ac54c1ae37df05bf865185",
