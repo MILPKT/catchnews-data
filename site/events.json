@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-24T14:39:55+08:00",
+  "updated": "2026-12-25T14:54:30+08:00",
   "notices": [
+    {
+      "title": "航空航天科技文化节 | 2026年“‘翼’展宏图 筑梦蓝天” 纸飞机大赛即将开始",
+      "link": "https://mp.weixin.qq.com/s/f4vMySGOmbz53QssQGsERg",
+      "published": "2026-12-24",
+      "source": "中大新闻网·院系动态"
+    },
     {
       "title": "药苑情深，盼您回家｜药学院2026年校友嘉年华暨校友理事大会邀您共叙情谊",
       "link": "https://mp.weixin.qq.com/s/psiWKQV0HiVj9yQwER4e7A",
@@ -34,8 +40,7 @@
     }
   ],
   "failed": [
-    "广州本地宝",
-    "中大新闻网·党政动态"
+    "广州本地宝"
   ],
   "events": [
     {
@@ -2293,6 +2298,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "1735859e30b45bfeb1f3ab43842836dc",
+      "title": "2027 广府迎春盆菜节",
+      "place": "广州国际医药港・健康方舟东广场（荔湾区）",
+      "start": "2027-01-21",
+      "end": "2027-01-26",
+      "time": "",
+      "until": "",
+      "area": "荔湾",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://huacheng.gz-cmc.com/pages/2026/12/24/33b48d35cdd745aab9e1026d22be320d.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-liwan-pencai-festival-2027/"
+      ],
+      "description": "1月21日〜1月26日（6天；每日时间待公布）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "75608486128c59fcb0833e9d80897bde",
       "title": "广州·星火动漫嘉年华—寒假联动",
       "place": "健康港星河COCO Park 负一层哆元空间（荔湾区东沙大道16号）",
@@ -2312,6 +2336,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "e8a364683a8c55908f1fbe664fce3790",
+      "title": "2027 荔枝湾水上花市",
+      "place": "广州市荔湾区荔湾湖公园、荔枝湾涌沿线（串联粤剧艺术博物馆、永庆坊）",
+      "start": "2027-01-30",
+      "end": "2027-02-05",
+      "time": "",
+      "until": "",
+      "area": "荔湾",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://huacheng.gz-cmc.com/pages/2026/12/24/33b48d35cdd745aab9e1026d22be320d.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-liwan-water-flower-market-2027/"
+      ],
+      "description": "1月30日〜2月5日（7天；每日开放时间待公布）",
+      "cost": "免费入场",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "8a6a53d754a9582989ef480daa81fbbf",
       "title": "2027 天河迎春花市（天河体育中心）",
       "place": "广州天河体育中心（天河区天河路299号）",
@@ -2326,6 +2369,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-tianhe-flower-market-2027/"
       ],
       "description": "2月2日 8:30 开市，至 2月6日 2:00 收市（为期4天）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "987967d0d3b15540a5cdb1096b3242ea",
+      "title": "2027 荔湾迎春花市（荔湾路）",
+      "place": "广州市荔湾区荔湾路（中山八路口～西华路口，860米主街）",
+      "start": "2027-02-03",
+      "end": "2027-02-05",
+      "time": "",
+      "until": "",
+      "area": "荔湾",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://huacheng.gz-cmc.com/pages/2026/12/24/33b48d35cdd745aab9e1026d22be320d.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-liwan-flower-market-2027/"
+      ],
+      "description": "2月3日〜5日（为期3天；每日开放时间待花市指挥部公布）",
       "cost": "",
       "source": "AsiaPopups"
     },
