@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25T14:54:30+08:00",
+  "updated": "2026-12-26T14:34:49+08:00",
   "notices": [
     {
       "title": "航空航天科技文化节 | 2026年“‘翼’展宏图 筑梦蓝天” 纸飞机大赛即将开始",
@@ -1221,6 +1221,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "e7f54bff8cd759efb373e19bda99483d",
+      "title": "一册护照 万里家国——纪念叶挺诞辰130周年暨殉难80周年特展（团一大纪念馆）",
+      "place": "团一大纪念馆（越秀区越秀南路73号，团一大广场）",
+      "start": "2026-12-10",
+      "end": "2027-03-20",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://whly.gd.gov.cn/service_new/hdyg/content/post_4987192.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-yeting-passport-2026/"
+      ],
+      "description": "周二至周日 9:00–17:30（17:00停止进场），周一闭馆",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "36e17c93e83e585882829fbe6e87cb3d",
       "title": "讲座预告 | 人工智能在土壤科学中的未来前沿研究",
       "place": "中山大学广州校区东校园地理科学与规划学院B528",
@@ -1924,6 +1943,25 @@
       ],
       "description": "主办方公布的是拟定安排，场次与入场要求请以最新通知为准。",
       "source": "中山医学院"
+    },
+    {
+      "id": "bf2674ee0262592581a7c2c65c00d151",
+      "title": "造物新语——广州数智非遗融合创新展示季（广州市文化馆）",
+      "place": "广州市文化馆 中心阁一楼特展厅（海珠区新滘中路288号）",
+      "start": "2026-12-22",
+      "end": "2027-05-31",
+      "time": "",
+      "until": "",
+      "area": "海珠",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://www.gz.gov.cn/zlgz/wlzx/content/post_11166272.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-zaowu-xinyu-intangible-2026/"
+      ],
+      "description": "周二至周日 9:00–17:30（16:30停止入场），周一闭馆",
+      "cost": "",
+      "source": "AsiaPopups"
     },
     {
       "id": "c1b547b0a2025f2292622b50466444ec",
