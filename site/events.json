@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-26T14:34:49+08:00",
+  "updated": "2026-12-27T14:27:59+08:00",
   "notices": [
+    {
+      "title": "这周日晚，“冬日颂歌”音乐会等你来→",
+      "link": "https://mp.weixin.qq.com/s/Th3MZB2JO5wWxMCXylYMVg",
+      "published": "2026-12-26",
+      "source": "中大新闻网·党政动态"
+    },
     {
       "title": "航空航天科技文化节 | 2026年“‘翼’展宏图 筑梦蓝天” 纸飞机大赛即将开始",
       "link": "https://mp.weixin.qq.com/s/f4vMySGOmbz53QssQGsERg",
@@ -30,12 +36,6 @@
       "title": "共赴冬日之约 | 2026年多语种文化节暨草地音乐会来啦",
       "link": "https://mp.weixin.qq.com/s/MSr6q3mHw8gzHOLCRmS7tg",
       "published": "2026-12-18",
-      "source": "中大新闻网·党政动态"
-    },
-    {
-      "title": "就在周日！多语种文化节暨草地音乐等你来",
-      "link": "https://mp.weixin.qq.com/s/UxtSECQgxxvWaVad2wU8sg",
-      "published": "2026-12-17",
       "source": "中大新闻网·党政动态"
     }
   ],
@@ -2018,6 +2018,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "d7d08f9effd25172b2cefb054006ed8a",
+      "title": "番禺天河城「一城冬诞」走心巧克力市集",
+      "place": "番禺天河城（番禺区长隆万博商务区）",
+      "start": "2026-12-24",
+      "end": "2027-01-03",
+      "time": "",
+      "until": "",
+      "area": "番禺",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://news.qq.com/rain/a/20261222A0DFCJ00",
+        "https://www.asiapopups.com/guangzhou/events/gz-panyu-teemall-chocolate-2026/"
+      ],
+      "description": "商场营业时间",
+      "cost": "免费入场",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "dc5ec1456a67510e9580ac968ba44086",
       "title": "《孤独摇滚》原画主题快闪（广州站）",
       "place": "时尚天河 西区ZL004（名创优品对面・天河区时尚天河商业广场）",
@@ -2184,6 +2203,25 @@
         "https://career.sysu.edu.cn/teachin/view/id/175368"
       ],
       "source": "中大就业指导中心"
+    },
+    {
+      "id": "502e6902c5a757ffb4a5782409ea59e6",
+      "title": "广州长隆互动游戏嘉年华音乐盛典",
+      "place": "广州长隆欢乐世界 + 长隆水上乐园专属区域（番禺区）",
+      "start": "2026-12-29",
+      "end": "2027-01-02",
+      "time": "",
+      "until": "",
+      "area": "番禺",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.chimelong.com/gz/news/3276.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-chimelong-carnival-2026/"
+      ],
+      "description": "12/31 欢乐世界 22:00 闭园、嘉年华专属区次日 00:10 闭园；其余日期两区 21:00 闭园",
+      "cost": "",
+      "source": "AsiaPopups"
     },
     {
       "id": "20b8a4cd48ac54c1ae37df05bf865185",
