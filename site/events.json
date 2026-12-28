@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T14:27:59+08:00",
+  "updated": "2026-12-28T15:20:01+08:00",
   "notices": [
     {
       "title": "这周日晚，“冬日颂歌”音乐会等你来→",
@@ -25,18 +25,6 @@
       "link": "https://mp.weixin.qq.com/s/P1Ii8ydnU8s-IZ7syZomog",
       "published": "2026-12-22",
       "source": "中大新闻网·院系动态"
-    },
-    {
-      "title": "年底有点累？来听新年音乐会放松一下",
-      "link": "https://mp.weixin.qq.com/s/ESMUe2gmHF6vnBbSqP_Nqg",
-      "published": "2026-12-18",
-      "source": "中大新闻网·党政动态"
-    },
-    {
-      "title": "共赴冬日之约 | 2026年多语种文化节暨草地音乐会来啦",
-      "link": "https://mp.weixin.qq.com/s/MSr6q3mHw8gzHOLCRmS7tg",
-      "published": "2026-12-18",
-      "source": "中大新闻网·党政动态"
     }
   ],
   "failed": [
@@ -52,7 +40,7 @@
       "time": "",
       "until": "",
       "area": "海珠",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://huodong.com/event/detail/qjyyey",
@@ -89,7 +77,7 @@
       "time": "",
       "until": "",
       "area": "越秀",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://huodong.com/event/detail/dprvvt",
@@ -127,7 +115,7 @@
       "time": "",
       "until": "",
       "area": "越秀",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.nywmuseum.org.cn/Exhibition/TDetails/lszl?nid=12603",
@@ -165,7 +153,7 @@
       "time": "",
       "until": "",
       "area": "海珠",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gz.gov.cn/zlgz/wlzx/content/post_10985405.html",
@@ -203,7 +191,7 @@
       "time": "",
       "until": "",
       "area": "白云",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://timesmuseum.org/cn/program/i-ll-catch-you-later",
@@ -222,7 +210,7 @@
       "time": "",
       "until": "",
       "area": "白云",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.timesmuseum.org/cn/program/on-the-verge-of-waking",
@@ -298,7 +286,7 @@
       "time": "",
       "until": "",
       "area": "天河",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://chinamuseum.org.cn/cma/detail.html?contentId=14826&id=14",
@@ -412,7 +400,7 @@
       "time": "",
       "until": "",
       "area": "番禺",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://mp.weixin.qq.com/s/ZlV4o1Uj-XrMkU6RCp2KMQ",
@@ -431,7 +419,7 @@
       "time": "",
       "until": "",
       "area": "海珠",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.dyshf.com/index.php?c=msg&id=5755",
@@ -450,7 +438,7 @@
       "time": "",
       "until": "",
       "area": "天河",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmuseum.org.cn/",
@@ -621,7 +609,7 @@
       "time": "",
       "until": "",
       "area": "海珠",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.sohu.com/a/1105355267_121106875",
@@ -659,7 +647,7 @@
       "time": "",
       "until": "",
       "area": "番禺",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://ycpai.ycwb.com/content/ikimvjjtic/content_54359448.html",
@@ -678,7 +666,7 @@
       "time": "",
       "until": "",
       "area": "荔湾",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202611/t20261124_18485.shtml",
@@ -708,23 +696,6 @@
       "source": "AsiaPopups"
     },
     {
-      "id": "db4ff868c7735205bf4ff1b77d5fcae4",
-      "title": "讲座预告｜中山大学—海森堡大学联合系列讲座“城市、社会与数字地理：中国与欧洲的案例”（第5讲）",
-      "place": "地理学院大楼A506(线上与线下结合)",
-      "start": "2026-11-26",
-      "end": "2026-11-26",
-      "time": "16:15",
-      "until": "17:45",
-      "area": "东校园",
-      "category": "科研",
-      "status": "",
-      "links": [
-        "https://gp.sysu.edu.cn/event/4856"
-      ],
-      "description": "主讲：Hooshmand Alizadeh（研究员 海德堡大学地理系）、谭一洺（副教授 中山大学地理科学与规划学院）",
-      "source": "中大地理科学与规划学院"
-    },
-    {
       "id": "399a40b1491c52728f7309adc5d7313b",
       "title": "光华永续——广东省纪念孙中山先生诞辰160周年书画展",
       "place": "广东美术馆新馆 四楼 15/16/17 号厅（荔湾区白鹅潭南路19号）",
@@ -733,7 +704,7 @@
       "time": "",
       "until": "",
       "area": "荔湾",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmoa.org/",
@@ -752,7 +723,7 @@
       "time": "",
       "until": "",
       "area": "天河",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmuseum.com/col9/list",
@@ -863,7 +834,7 @@
       "time": "",
       "until": "",
       "area": "海珠",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.sohu.com/a/1107677592_120046696",
@@ -1139,7 +1110,7 @@
       "time": "",
       "until": "",
       "area": "越秀",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://news.qq.com/rain/a/20261207A0A8HZ00",
@@ -1229,7 +1200,7 @@
       "time": "",
       "until": "",
       "area": "越秀",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://whly.gd.gov.cn/service_new/hdyg/content/post_4987192.html",
@@ -1301,7 +1272,7 @@
       "time": "",
       "until": "",
       "area": "黄埔",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gzhsmuseum.com/exhibition/detail/content?id=52&type=2",
@@ -1377,7 +1348,7 @@
       "time": "",
       "until": "",
       "area": "荔湾",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261207_18538.shtml",
@@ -1450,7 +1421,7 @@
       "time": "",
       "until": "",
       "area": "荔湾",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261215_18546.shtml",
@@ -1656,7 +1627,7 @@
       "time": "",
       "until": "",
       "area": "番禺",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://ficanews.com/a/uganda-to-open-a-journey-to-uganda-art-show-in-guangzhou",
@@ -1694,7 +1665,7 @@
       "time": "",
       "until": "",
       "area": "荔湾",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261216_18551.shtml",
@@ -1713,7 +1684,7 @@
       "time": "",
       "until": "",
       "area": "荔湾",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261216_18549.shtml",
@@ -1732,7 +1703,7 @@
       "time": "",
       "until": "",
       "area": "天河",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://ycpai.ycwb.com/content/ikimvjjtic/content_54359448.html",
@@ -1846,7 +1817,7 @@
       "time": "",
       "until": "",
       "area": "海珠",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.sohu.com/a/1107677592_120046696",
@@ -1949,12 +1920,12 @@
       "title": "造物新语——广州数智非遗融合创新展示季（广州市文化馆）",
       "place": "广州市文化馆 中心阁一楼特展厅（海珠区新滘中路288号）",
       "start": "2026-12-22",
-      "end": "2027-05-31",
+      "end": "2027-05-09",
       "time": "",
       "until": "",
       "area": "海珠",
       "category": "展览",
-      "status": "",
+      "status": "时间已调整",
       "links": [
         "https://www.gz.gov.cn/zlgz/wlzx/content/post_11166272.html",
         "https://www.asiapopups.com/guangzhou/events/gz-zaowu-xinyu-intangible-2026/"
@@ -1972,7 +1943,7 @@
       "time": "",
       "until": "",
       "area": "广州其他",
-      "category": "展览",
+      "category": "商场",
       "status": "",
       "links": [
         "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261221_18555.shtml",
@@ -2224,6 +2195,22 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "bfefad8fb68f5f52ad68b31accfc10c5",
+      "title": "学而思27届秋季校园招聘研后专场宣讲会",
+      "place": "熊德龙学生活动中心何镜波讲学厅",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "time": "15:00",
+      "until": "",
+      "area": "南校园",
+      "category": "就业",
+      "status": "",
+      "links": [
+        "https://career.sysu.edu.cn/teachin/view/id/175364"
+      ],
+      "source": "中大就业指导中心"
+    },
+    {
       "id": "20b8a4cd48ac54c1ae37df05bf865185",
       "title": "2026-2027 湖南卫视芒果TV跨年演唱会（广州南沙）",
       "place": "大湾区文化体育中心 体育场（南沙区万顷沙镇滨湾路）",
@@ -2431,6 +2418,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "51b1419b640a5ae4a6d2bc83e95fe961",
+      "title": "2027 花都迎春花市（广州花卉之都）",
+      "place": "广州市花都区花城街东边村 广州花卉之都园区（芙蓉大道中37号）",
+      "start": "2027-02-02",
+      "end": "2027-02-05",
+      "time": "",
+      "until": "",
+      "area": "花都",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://news.dayoo.com/gzrbrmt/202612/24/170615_55036853.htm",
+        "https://www.asiapopups.com/guangzhou/events/gz-huadu-flower-market-2027/"
+      ],
+      "description": "2月2日 10:00 开市，至 2月5日 22:00 结束（为期4天）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "8a6a53d754a9582989ef480daa81fbbf",
       "title": "2027 天河迎春花市（天河体育中心）",
       "place": "广州天河体育中心（天河区天河路299号）",
@@ -2445,6 +2451,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-tianhe-flower-market-2027/"
       ],
       "description": "2月2日 8:30 开市，至 2月6日 2:00 收市（为期4天）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "b779ade77fe35880aa13de6ead3f3239",
+      "title": "2027 南沙迎春花市（海滨路・太极公园旁）",
+      "place": "广州市南沙区南沙街道海滨路（太极公园旁）",
+      "start": "2027-02-02",
+      "end": "2027-02-04",
+      "time": "",
+      "until": "",
+      "area": "南沙",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.gz.gov.cn/zlgz/wlzx/content/post_11170754.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-nansha-flower-market-2027/"
+      ],
+      "description": "2月2日–4日 每日 10:00–22:00",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -2577,6 +2602,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-manwuyu-lantern-2027/"
       ],
       "description": "",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "06e5af58841c5ece98cf40deef003b2a",
+      "title": "《蔚蓝档案》POP UP SHOP（广州・animate 广州店）",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区吉祥路1号）",
+      "start": "2027-02-27",
+      "end": "2027-03-21",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://group.kadokawa.co.jp/information/promotional_topics/article-16507.html",
+        "https://www.asiapopups.com/guangzhou/events/bluearchive-kimono-guangzhou-2027/"
+      ],
+      "description": "商场营业时间内（10:00–21:30，周末至 22:00）",
       "cost": "",
       "source": "AsiaPopups"
     }
