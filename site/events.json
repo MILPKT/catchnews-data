@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28T15:20:01+08:00",
+  "updated": "2026-12-29T15:37:56+08:00",
   "notices": [
     {
       "title": "这周日晚，“冬日颂歌”音乐会等你来→",
@@ -1140,6 +1140,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "0d9dad7addd1561090e4225ea0106249",
+      "title": "出神——罗玉鑫作品展",
+      "place": "尚榕美术（天河区员村程介西大田基南10号，临江大道与员村二横路交叉口南200米）",
+      "start": "2026-12-07",
+      "end": "2027-03-21",
+      "time": "",
+      "until": "",
+      "area": "天河",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://gd.sina.com.cn/news/zhuazhan/2026-12-16/detail-inkehysw1263096.shtml",
+        "https://www.asiapopups.com/guangzhou/events/gz-chushen-luoyuxin-2026/"
+      ],
+      "description": "周二至周日 10:00–17:30（周一闭馆）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "6ccf686222fb58498cb368ee8dece331",
       "title": "讲座预告｜童年与青年群体的数字地理研究",
       "place": "中山大学广州校区东校园地理科学与规划学院A506",
@@ -2103,6 +2122,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "70fca042c2625f2091d4c4fcf3ee1cbb",
+      "title": "《鸣潮》「雨霁花时」系列周边快闪 广州站（animate 广州店）",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区中山五路）",
+      "start": "2026-12-26",
+      "end": "2027-01-24",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.kurobbs.com/mc/post/1585020956076003328",
+        "https://www.asiapopups.com/guangzhou/events/gz-wuwa-yujihua-popup-2026/"
+      ],
+      "description": "商场 10:00–22:00（须按预约时段入场）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "7639acc070fb56f0925f6753734884d4",
       "title": "张韶涵「玩家」巡回演唱会 广州站",
       "place": "天河体育中心体育场（天河区天河路299号）",
@@ -2229,6 +2267,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "8b7c3e5124b95b8d9e87eb84ad974249",
+      "title": "李荣浩「黑马」世界巡回演唱会 广州站",
+      "place": "广州大学城体育中心体育场（番禺区大学城）",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "time": "",
+      "until": "",
+      "area": "番禺",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://detail.damai.cn/item.htm?id=1086140371733",
+        "https://www.asiapopups.com/guangzhou/events/gz-lironghao-heima-2027/"
+      ],
+      "description": "12月31日 21:00；1月1日至3日 19:00",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "b770cfa7773e5a33804d49ed0660eb55",
       "title": "「我们同样勇敢」·2027启新主题晚会（广州中山纪念堂）",
       "place": "广州中山纪念堂（越秀区东风中路259号）",
@@ -2282,6 +2339,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-bay-area-lantern-2027/"
       ],
       "description": "展期90天；日夜双游：白天逛庙会、夜间赏灯",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "ab3748f8a61b5661985ccdd59d97d58c",
+      "title": "BanG Dream! STORE「Morfonica × Flower Garden」in animate 广州店",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区中山五路）",
+      "start": "2027-01-01",
+      "end": "2027-02-11",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://sina.cn/news/detail/5380042852140871.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-morfonica-flower-garden-2027/"
+      ],
+      "description": "以 animate 门店营业时间为准",
       "cost": "",
       "source": "AsiaPopups"
     },
