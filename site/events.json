@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T15:37:56+08:00",
+  "updated": "2026-12-30T15:10:50+08:00",
   "notices": [
     {
       "title": "这周日晚，“冬日颂歌”音乐会等你来→",
@@ -789,22 +789,6 @@
       "description": "10:00-22:00（每日5场，最后点单20:00）",
       "cost": "",
       "source": "AsiaPopups"
-    },
-    {
-      "id": "5803eff8e156500b83493cf3adecdabc",
-      "title": "“史鉴物华·千境逐梦”史物联办主题嘉年华",
-      "place": "中山大学广州校区南校园亲新广场",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "time": "14:30",
-      "until": "20:00",
-      "area": "南校园",
-      "category": "校园",
-      "status": "",
-      "links": [
-        "https://phys.sysu.edu.cn/article/1868"
-      ],
-      "source": "中大物理学院·青年之窗"
     },
     {
       "id": "34fc377a832d56efbbcc2a315b6219da",
@@ -2324,6 +2308,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "0ab33c6110925eedb4ac40c50721bb39",
+      "title": "《GIVEN 被赠与的未来》COSMETIC COLLABORATION POP UP STORE｜广州",
+      "place": "动漫星城 三月兽广州动漫星城店（越秀区吉祥路1号）",
+      "start": "2027-01-01",
+      "end": "2027-01-17",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://weibo.com/6375444839/RxzuqqEiu",
+        "https://www.asiapopups.com/guangzhou/events/gz-given-cosmetic-popup-2027/"
+      ],
+      "description": "商场营业时间",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "71ab7c7e73b651efbf108ae4d97811e4",
       "title": "2027年粤港澳大湾区灯会（庙会）「神州辉映 湾区同心」",
       "place": "广州南沙滨海公园 + 南沙天后宫（南沙区港湾街道，园区约800亩）",
@@ -2339,6 +2342,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-bay-area-lantern-2027/"
       ],
       "description": "展期90天；日夜双游：白天逛庙会、夜间赏灯",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "810ff1540cc758ba9d718b94ebdf53be",
+      "title": "CHEERSY ST. 快闪首站（广州君超中心）",
+      "place": "君超中心 L1层 A中庭（广州市天河区黄埔大道中652号）",
+      "start": "2027-01-01",
+      "end": "2027-01-06",
+      "time": "",
+      "until": "",
+      "area": "天河",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://sina.cn/news/detail/5377566392453033.html",
+        "https://www.asiapopups.com/guangzhou/events/cheersy-st-popup-junchao-2027/"
+      ],
+      "description": "10:00〜21:30",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -2377,6 +2399,25 @@
         "https://www.asiapopups.com/guangzhou/events/firefly-gz/"
       ],
       "description": "09:00-17:00",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "50b3939aa2025da1bdd0db75efd436b9",
+      "title": "《明日方舟：终末地》一周年庆典主题快闪广州站",
+      "place": "星寰国际商业中心 1楼中庭（越秀区侨光西路11号）",
+      "start": "2027-01-01",
+      "end": "2027-01-28",
+      "time": "10:00",
+      "until": "21:00",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://www.xiaohongshu.com/discovery/item/6b2e45c6000000000d03abad?source=webshare&xhsshare=pc_web&xsec_token=AByMq-MhbNJc9B0TkdWyHIEVj5IvBcuivXYahDi5VM9OM=&xsec_source=pc_share",
+        "https://www.asiapopups.com/guangzhou/events/gz-endfield-1st-anniv-2027/"
+      ],
+      "description": "每日 10:00–21:00",
       "cost": "",
       "source": "AsiaPopups"
     },
