@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-30T15:10:50+08:00",
+  "updated": "2026-12-31T15:14:16+08:00",
   "notices": [
+    {
+      "title": "饺香暖冬至，绿意润人心 ——中山大学习近平生态文明思想学习宣讲团开展冬至文化节主题宣讲活动",
+      "link": "https://mp.weixin.qq.com/s/9Gc2OcCdDLBiA2vScgxuUQ",
+      "published": "2026-12-30",
+      "source": "中大新闻网·院系动态"
+    },
     {
       "title": "这周日晚，“冬日颂歌”音乐会等你来→",
       "link": "https://mp.weixin.qq.com/s/Th3MZB2JO5wWxMCXylYMVg",
@@ -2380,6 +2386,44 @@
         "https://www.asiapopups.com/guangzhou/events/gz-morfonica-flower-garden-2027/"
       ],
       "description": "以 animate 门店营业时间为准",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "b09061800d9e52ebba3a5aea321502ce",
+      "title": "「Pudding Day 布丁日」二周年派对手帐市集 广州K11",
+      "place": "广州K11 户外西广场（天河区珠江东路）",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "time": "",
+      "until": "",
+      "area": "天河",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.163.com/dy/article/LEPC1K3J05447YW5.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-k11-pudding-day-2027/"
+      ],
+      "description": "10:00–22:00（以现场公告为准）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "f13e43215f87548796b54dea6eb501f3",
+      "title": "烟火海珠・「eat起大放送」太古仓元旦市集",
+      "place": "太古仓码头 东广场（海珠区润江北路）",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "time": "",
+      "until": "",
+      "area": "海珠",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://huacheng.gz-cmc.com/pages/2026/12/30/16157f20dfe7407eb52c3f9f43d2d93e.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-taicang-newyear-market-2027/"
+      ],
+      "description": "以现场公告为准",
       "cost": "",
       "source": "AsiaPopups"
     },
