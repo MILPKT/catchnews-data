@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T15:14:16+08:00",
+  "updated": "2027-01-01T15:34:38+08:00",
   "notices": [
     {
       "title": "饺香暖冬至，绿意润人心 ——中山大学习近平生态文明思想学习宣讲团开展冬至文化节主题宣讲活动",
@@ -24,12 +24,6 @@
       "title": "药苑情深，盼您回家｜药学院2026年校友嘉年华暨校友理事大会邀您共叙情谊",
       "link": "https://mp.weixin.qq.com/s/psiWKQV0HiVj9yQwER4e7A",
       "published": "2026-12-23",
-      "source": "中大新闻网·院系动态"
-    },
-    {
-      "title": "第八届中山大学航空航天科技文化节，开幕！",
-      "link": "https://mp.weixin.qq.com/s/P1Ii8ydnU8s-IZ7syZomog",
-      "published": "2026-12-22",
       "source": "中大新闻网·院系动态"
     }
   ],
@@ -2223,6 +2217,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "9cb4caf440d354ca801edfdcdfa4cb7c",
+      "title": "圆象——谢震作品展（广东美术馆新馆）",
+      "place": "广东美术馆新馆（白鹅潭）4楼 14号厅（荔湾区白鹅潭南路19号）",
+      "start": "2026-12-29",
+      "end": "2027-03-07",
+      "time": "",
+      "until": "",
+      "area": "荔湾",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261229_18559.shtml",
+        "https://www.asiapopups.com/guangzhou/events/gz-xiezhen-yuanxiang-2026/"
+      ],
+      "description": "周二至周日 9:00–17:00（16:30 停止入场），周一闭馆",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "bfefad8fb68f5f52ad68b31accfc10c5",
       "title": "学而思27届秋季校园招聘研后专场宣讲会",
       "place": "熊德龙学生活动中心何镜波讲学厅",
@@ -2725,6 +2738,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-wuxian-ciyuan-cny-2027/"
       ],
       "description": "10:00 起",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "614fd1c809055156823d99919d7b4551",
+      "title": "《家庭教师HITMAN REBORN!》POP UP SHOP in animate（广州・animate 广州店）",
+      "place": "animate 广州店（动漫星城东区负二层 E2017-2018，越秀区吉祥路1号）",
+      "start": "2027-02-13",
+      "end": "2027-02-28",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "二次元",
+      "status": "",
+      "links": [
+        "https://prtimes.jp/main/html/rd/p/000009775.000016064.html",
+        "https://www.asiapopups.com/guangzhou/events/reborn-animate-guangzhou-2027/"
+      ],
+      "description": "商场营业时间内（10:00–21:30，周末至 22:00）",
       "cost": "",
       "source": "AsiaPopups"
     },
