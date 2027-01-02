@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T15:34:38+08:00",
+  "updated": "2027-01-02T15:00:32+08:00",
   "notices": [
     {
       "title": "饺香暖冬至，绿意润人心 ——中山大学习近平生态文明思想学习宣讲团开展冬至文化节主题宣讲活动",
@@ -19,18 +19,31 @@
       "link": "https://mp.weixin.qq.com/s/f4vMySGOmbz53QssQGsERg",
       "published": "2026-12-24",
       "source": "中大新闻网·院系动态"
-    },
-    {
-      "title": "药苑情深，盼您回家｜药学院2026年校友嘉年华暨校友理事大会邀您共叙情谊",
-      "link": "https://mp.weixin.qq.com/s/psiWKQV0HiVj9yQwER4e7A",
-      "published": "2026-12-23",
-      "source": "中大新闻网·院系动态"
     }
   ],
   "failed": [
     "广州本地宝"
   ],
   "events": [
+    {
+      "id": "34b7844c5a685f8099d748db433fa501",
+      "title": "互利天下——广东外贸一千年",
+      "place": "广东省博物馆 三楼展厅二（天河区珠江东路2号）",
+      "start": "2025-10-15",
+      "end": "2027-02-14",
+      "time": "",
+      "until": "",
+      "area": "天河",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.gdmuseum.org.cn/cn/col51/18155",
+        "https://www.asiapopups.com/guangzhou/events/gz-gdmuseum-mutual-benefit-2027/"
+      ],
+      "description": "周二至周日 9:00–17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
     {
       "id": "71c227dc680c51c491ec1e185bd89a69",
       "title": "“一念敦煌”石窟艺术大展",
@@ -2182,6 +2195,25 @@
       "source": "AsiaPopups"
     },
     {
+      "id": "73f122d0ce595e888b3b0e2e33e68af0",
+      "title": "四海聚镜——沈燕孺生命纪实摄影展",
+      "place": "广州图书馆 负一层大展厅（天河区珠江东路4号）",
+      "start": "2026-12-27",
+      "end": "2027-01-18",
+      "time": "",
+      "until": "",
+      "area": "天河",
+      "category": "展览",
+      "status": "",
+      "links": [
+        "https://www.sina.cn/weibo/detail/5379653897551968.html",
+        "https://www.asiapopups.com/guangzhou/events/gz-library-shenyanru-wildlife-2027/"
+      ],
+      "description": "9:00–17:30（逢周三闭馆）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
       "id": "8fda4e4badae5c3d9ef43d852351cfd2",
       "title": "深圳市罗湖区教育局2027届校园招聘宣讲会",
       "place": "熊德龙学生活动中心何镜波讲学厅",
@@ -2266,6 +2298,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-hunan-newyear-concert-2027/"
       ],
       "description": "12月31日 19:30 开演",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "2a333283290e5df984ccc008a1cff321",
+      "title": "语说根脉——粤语文化中的湾区记忆",
+      "place": "广东美术馆本馆（二沙岛）一楼「见园」空间（越秀区烟雨路38号）",
+      "start": "2026-12-31",
+      "end": "2027-02-28",
+      "time": "",
+      "until": "",
+      "area": "越秀",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.gdmoa.org/Exhibition/Exhibitions/2026/202612/t20261229_18557.shtml",
+        "https://www.asiapopups.com/guangzhou/events/gz-gdmoa-speaking-roots-2027/"
+      ],
+      "description": "周二至周日 9:00–17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
       "cost": "",
       "source": "AsiaPopups"
     },
@@ -2418,6 +2469,25 @@
         "https://www.asiapopups.com/guangzhou/events/gz-k11-pudding-day-2027/"
       ],
       "description": "10:00–22:00（以现场公告为准）",
+      "cost": "",
+      "source": "AsiaPopups"
+    },
+    {
+      "id": "b7cfe0b3b7495a36aad7301a3cabcc6f",
+      "title": "温度——中国美术家协会首届设计大展",
+      "place": "广东美术馆新馆 二楼4/5/6/7/8号厅（荔湾区白鹅潭南路19号）",
+      "start": "2027-01-01",
+      "end": "2027-02-28",
+      "time": "",
+      "until": "",
+      "area": "荔湾",
+      "category": "商场",
+      "status": "",
+      "links": [
+        "https://www.gdmoa.org/Exhibition/Exhibitions/2027/202701/t20270101_18561.shtml",
+        "https://www.asiapopups.com/guangzhou/events/gz-gdmoa-warmth-design-2027/"
+      ],
+      "description": "周二至周日 9:00–17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
       "cost": "",
       "source": "AsiaPopups"
     },
